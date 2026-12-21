@@ -1,0 +1,32 @@
+# Intro to Data Science: course environment
+#
+# Create it (run once, in a terminal / Anaconda Prompt, from the folder holding this file):
+#     conda env create -f environment.yml
+# Activate it (every time you work on the course):
+#     conda activate intro-ds
+# Start JupyterLab from inside the activated environment:
+#     jupyter lab
+#
+# Versions are pinned to major.minor so that the version-pinned documentation links
+# in every lab notebook match what students are running. Patch releases (e.g. 2.5.x)
+# are allowed so bug fixes still install.
+#
+# Uses only the community conda-forge channel ("nodefaults" keeps Anaconda's
+# `defaults` channel out of the environment).
+
+name: intro-ds
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.13
+  - numpy=2.5
+  - pandas=3.1
+  - matplotlib=3.11
+  - seaborn=0.13
+  - scikit-learn=1.10
+  - scipy
+  - jupyterlab=4.7
+  - ipykernel
+  - pyarrow        # pandas Parquet support
+  - openpyxl       # pandas Excel support
